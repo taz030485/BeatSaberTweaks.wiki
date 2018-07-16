@@ -9,5 +9,5 @@ New feature include:
 
 (Features marked 'Party' will work in Party Mode only as to not mess with online leaderboards)
 
-Known Issues:
+Known Issues:  
 Vibration is disabled when One Color is turned on, since one controller will vibrate when the other hits notes.
