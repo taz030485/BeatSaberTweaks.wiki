@@ -4,7 +4,8 @@
 - One Color (Party)
 - Remove Bombs (Party)
 - Remove High Walls/Overhead Obstacles (Party)
-- Override Note Speed (Party)
+- Change Song Speed (Party) (Same as PracticePlugin, but without needing No Fail)
+- Override Note Speed (Party) (The speed the note move towards you)
 - And more!
 
 (Features marked 'Party' will work in Party Mode only as to not mess with online leaderboards)
