@@ -3,7 +3,7 @@
 - No Arrows (Party)
 - One Color (Party)
 - Remove Bombs (Party)
-- Remove High Walls (Party)
+- Remove High Walls/Overhead Obstacles (Party)
 - Override Note Speed (Party)
 - And more!
 
