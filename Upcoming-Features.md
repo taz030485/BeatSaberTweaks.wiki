@@ -1,2 +1,3 @@
 **New feature include:**  
-- Updating for next Beat Saber version
+- Instant Fail
+- Speed up on hit/miss
